@@ -13,10 +13,13 @@
     .hero { padding:80px 20px; text-align:center; background:url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438') center/cover; }
     .hero h2 { font-size:40px; margin-bottom:10px; }
     .section { padding:40px 20px; max-width:1000px; margin:auto; }
-    .services, .contact { display:flex; flex-wrap:wrap; gap:20px; }
+    .branches { display:flex; flex-wrap:wrap; gap:20px; }
     .card { background:#222; padding:20px; border-radius:10px; flex:1; min-width:250px; }
+    iframe { width:100%; height:200px; border:none; border-radius:10px; margin-top:10px; }
     footer { text-align:center; padding:20px; background:#000; }
     button { padding:10px 20px; border:none; background:#f5a623; color:#000; cursor:pointer; border-radius:5px; }
+    a.button-link { text-decoration:none; }
+    .instagram { display:block; margin:20px auto; text-align:center; }
   </style>
 </head>
 <body>
@@ -27,31 +30,60 @@
 </header>
 
 <nav>
-  <a href="#services">Services</a>
+  <a href="#branches">Branches</a>
+  <a href="#price">Price List</a>
   <a href="#about">About</a>
-  <a href="#contact">Contact</a>
 </nav>
 
 <section class="hero">
   <h2>Fresh Cuts Every Time</h2>
   <p>Your go-to barbershop for style and confidence</p>
-  <button>Book Now</button>
 </section>
 
-<section id="services" class="section">
-  <h2>Our Services</h2>
-  <div class="services">
+<section id="branches" class="section">
+  <h2>Our Branches</h2>
+  <div class="branches">
     <div class="card">
-      <h3>Haircut</h3>
-      <p>Clean and stylish cuts tailored for you.</p>
+      <h3>SS2 Petaling Jaya</h3>
+      <p><strong>Hours:</strong><br>
+      Mon - Fri: 11:00 AM – 8:00 PM<br>
+      Sat / Sun / PH: 11:00 AM – 7:30 PM</p>
+      <a class="button-link" href="https://dudesbarbershopjaya1.setmore.com/" target="_blank">
+        <button>Book Now</button>
+      </a>
+      <iframe src="https://maps.google.com/maps?q=SS2%20Petaling%20Jaya&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
     </div>
+
     <div class="card">
-      <h3>Beard Trim</h3>
-      <p>Keep your beard sharp and fresh.</p>
+      <h3>Kota Damansara</h3>
+      <p><strong>Hours:</strong><br>
+      Tue - Fri: 11:00 AM – 8:00 PM<br>
+      Sat / Sun / PH: 11:00 AM – 7:30 PM</p>
+      <a class="button-link" href="https://wa.me/601155586123" target="_blank">
+        <button>Book via WhatsApp</button>
+      </a>
+      <iframe src="https://maps.google.com/maps?q=Dataran%20Cascades%20Kota%20Damansara&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
     </div>
+  </div>
+</section>
+
+<section id="price" class="section">
+  <h2>Price List</h2>
+  <div class="branches">
     <div class="card">
-      <h3>Hair Styling</h3>
-      <p>Modern styles with professional touch.</p>
+      <p>Wash & Cut (Barber) — RM 38</p>
+      <p>Wash & Cut (Head Barber) — RM 50</p>
+      <p>Wash & Cut (Barber Stylist) — RM 60</p>
+      <p>Hot Towel Shave — RM 35</p>
+      <p>Beard Trim — RM 25</p>
+      <p>Eye Brow Trim — RM 15</p>
+      <p>Korean Straight — from RM 100</p>
+      <p>Korean Perm — from RM 100</p>
+      <p>Down Perm — from RM 30</p>
+      <p>Colour — from RM 100</p>
+      <p>Highlight — from RM 100</p>
+      <br>
+      <p><em>*Barber Stylist available at Kota Damansara branch only*</em></p>
     </div>
   </div>
 </section>
@@ -61,21 +93,18 @@
   <p>Dudes Barbershop is all about precision, style, and customer satisfaction. Our experienced barbers make sure you leave looking your best.</p>
 </section>
 
-<section id="contact" class="section">
-  <h2>Contact Us</h2>
-  <div class="contact">
-    <div class="card">
-      <h3>Location</h3>
-      <p>Shah Alam, Selangor</p>
-    </div>
-    <div class="card">
-      <h3>Phone</h3>
-      <p>+60 123 456 789</p>
-    </div>
-    <div class="card">
-      <h3>Hours</h3>
-      <p>Mon - Sun: 10AM - 9PM</p>
-    </div>
+<section class="section instagram">
+  <h2>Follow Us</h2>
+  <a href="https://instagram.com/" target="_blank">
+    <button>Visit Our Instagram</button>
+  </a>
+</section>
+
+<section class="section">
+  <h2>Contact</h2>
+  <div class="card">
+    <p><strong>Email:</strong><br>
+    dudesbarbershopmy@gmail.com</p>
   </div>
 </section>
 
